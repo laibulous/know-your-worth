@@ -1,0 +1,38 @@
+{
+  "software-engineer": {
+    "san-francisco": { "min": 120000, "max": 180000, "median": 150000, "sample_size": 450 },
+    "austin": { "min": 95000, "max": 140000, "median": 115000, "sample_size": 320 },
+    "new-york": { "min": 115000, "max": 175000, "median": 145000, "sample_size": 580 },
+    "seattle": { "min": 125000, "max": 170000, "median": 147000, "sample_size": 390 }
+  },
+  "marketing-manager": {
+    "san-francisco": { "min": 85000, "max": 125000, "median": 105000, "sample_size": 280 },
+    "austin": { "min": 68000, "max": 95000, "median": 81000, "sample_size": 220 },
+    "new-york": { "min": 80000, "max": 120000, "median": 100000, "sample_size": 340 },
+    "seattle": { "min": 75000, "max": 110000, "median": 92000, "sample_size": 190 }
+  },
+  "product-manager": {
+    "san-francisco": { "min": 110000, "max": 165000, "median": 137000, "sample_size": 310 },
+    "austin": { "min": 85000, "max": 130000, "median": 107000, "sample_size": 180 },
+    "new-york": { "min": 105000, "max": 160000, "median": 132000, "sample_size": 420 },
+    "seattle": { "min": 100000, "max": 150000, "median": 125000, "sample_size": 240 }
+  },
+  "data-analyst": {
+    "san-francisco": { "min": 75000, "max": 110000, "median": 92000, "sample_size": 260 },
+    "austin": { "min": 58000, "max": 85000, "median": 71000, "sample_size": 150 },
+    "new-york": { "min": 70000, "max": 105000, "median": 87000, "sample_size": 310 },
+    "seattle": { "min": 68000, "max": 98000, "median": 83000, "sample_size": 175 }
+  },
+  "graphic-designer": {
+    "san-francisco": { "min": 60000, "max": 90000, "median": 75000, "sample_size": 190 },
+    "austin": { "min": 48000, "max": 72000, "median": 60000, "sample_size": 120 },
+    "new-york": { "min": 58000, "max": 88000, "median": 73000, "sample_size": 230 },
+    "seattle": { "min": 55000, "max": 82000, "median": 68000, "sample_size": 140 }
+  },
+  "sales-representative": {
+    "san-francisco": { "min": 55000, "max": 95000, "median": 75000, "sample_size": 340 },
+    "austin": { "min": 45000, "max": 75000, "median": 60000, "sample_size": 280 },
+    "new-york": { "min": 52000, "max": 90000, "median": 71000, "sample_size": 450 },
+    "seattle": { "min": 50000, "max": 85000, "median": 67000, "sample_size": 210 }
+  }
+}
